@@ -1,0 +1,13 @@
+{
+  "name": "bot-wa-gratis",
+  "version": "1.0.0",
+  "description": "Bot WA 24/7 Gratis",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
